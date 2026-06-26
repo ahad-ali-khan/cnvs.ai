@@ -31,6 +31,6 @@ Next.js · React · TypeScript · Tailwind · Framer Motion · Supabase · Verce
 
 ## Demo
 
-[Live demo →](https://cnvs-ai.vercel.app)
+[Live demo →](https://cnvs2ai.vercel.app)
 
 ![CNVS AI demo](./demo.gif)
